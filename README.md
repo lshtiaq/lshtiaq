@@ -1,109 +1,115 @@
 <div align="center">
 
-<img src="https://www.gitskins.com/api/section/hero?username=lshtiaq&theme=matrix&style=aura" width="100%" alt="Developer profile banner"/>
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · lshtiaq</sub></p>
+<h1>lshtiaq</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Building useful software and sharing the work in public.</p>
+<p><strong>● Building and sharing work in public</strong></p>
 
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&duration=3000&pause=1000&color=4ADE80&center=true&vCenter=true&width=600&height=55&lines=HELLO%2C+I%27M+ISHTIAQ;CSE+STUDENT+%7C+DEVELOPER;BUILDING+THINGS+WITH+CODE" alt="Typing SVG"/>
-
+<p><a href="https://github.com/lshtiaq">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/256753190?u=0da4caa7ef7457baf8704a1a5e8642d4af5631b7&amp;v=4" width="180" alt="lshtiaq GitHub avatar" />
+</td>
+</tr>
+</table>
 </div>
 
----
+<h2>What teams can evaluate quickly</h2>
 
-## `> ABOUT`
-
-<table>
+<table width="100%">
 <tr>
-<td width="75%">
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · JavaScript · TypeScript · HTML</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>4 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>61 contributions · 15 active days</p></td>
+</tr>
+</table>
 
-### Ishtiaq
+<p><sub>Building useful software and sharing the work in public.</sub></p>
 
-CSE Student | Developer
+<h2>Proof at a glance</h2>
 
-Currently exploring software development, web technologies, and AI-powered applications.
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>4</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>61</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
-- Learning and building new things through code.
-- Working on academic and personal projects.
-- Interested in software engineering and technology.
-- Always experimenting with new ideas.
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=lshtiaq"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=lshtiaq&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F256753190%3Fu%3D0da4caa7ef7457baf8704a1a5e8642d4af5631b7%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=lshtiaq&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F256753190%3Fu%3D0da4caa7ef7457baf8704a1a5e8642d4af5631b7%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="lshtiaq GitHub proof metrics" />
+</picture></a>
+</p>
 
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=lshtiaq&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F256753190%3Fu%3D0da4caa7ef7457baf8704a1a5e8642d4af5631b7%26v%3D4&repos=lshtiaq%2Flshtiaq%2Clshtiaq%2FNasa-Space-App-challange-2026%2Clshtiaq%2FWebTech_Project_Fall2026-27_GroupNumbe-1-%2Clshtiaq%2FWebTech_Fall2026-27&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=lshtiaq&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F256753190%3Fu%3D0da4caa7ef7457baf8704a1a5e8642d4af5631b7%26v%3D4&repos=lshtiaq%2Flshtiaq%2Clshtiaq%2FNasa-Space-App-challange-2026%2Clshtiaq%2FWebTech_Project_Fall2026-27_GroupNumbe-1-%2Clshtiaq%2FWebTech_Fall2026-27&v=recruiter-projects-1&mode=dark" width="100%" alt="lshtiaq selected projects" />
+</picture>
 </td>
-<td width="25%" align="center">
-
-<img src="https://github.com/lshtiaq.png" width="120" alt="Ishtiaq's GitHub avatar"/>
-
-**LSHTIAQ**
-
+<td width="42%" valign="top">
+<h3><a href="https://github.com/lshtiaq/lshtiaq">lshtiaq</a></h3>
+<p>A selected public project.</p>
+<p><sub>⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/lshtiaq/lshtiaq">Read the repository →</a></p>
 </td>
 </tr>
 </table>
 
----
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/lshtiaq/Nasa-Space-App-challange-2026">Nasa-Space-App-challange-2026</a></h3><p>A selected public project.</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/lshtiaq/WebTech_Project_Fall2026-27_GroupNumbe-1-">WebTech_Project_Fall2026-27_GroupNumbe-1-</a></h3><p>A selected public project.</p><p><sub>HTML · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/lshtiaq/WebTech_Fall2026-27">WebTech_Fall2026-27</a></h3><p>A selected public project.</p><p><sub>PHP · ⭐ 0</sub></p></td>
+</tr>
+</table>
 
-## `> GITHUB STATISTICS`
+<h2>Technical toolkit</h2>
 
-<div align="center">
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=lshtiaq&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F256753190%3Fu%3D0da4caa7ef7457baf8704a1a5e8642d4af5631b7%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=lshtiaq&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F256753190%3Fu%3D0da4caa7ef7457baf8704a1a5e8642d4af5631b7%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="lshtiaq technology stack" />
+</picture>
+</p>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=lshtiaq&show_icons=true&hide_border=true&bg_color=0D1117&title_color=4ADE80&icon_color=4ADE80&text_color=C9D1D9&ring_color=4ADE80" alt="GitHub Stats"/>
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>74% of public code</sub></td>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>13% of public code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>12% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>2% of public code</sub></td>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>0% of public code</sub></td>
+</tr>
+</table>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lshtiaq&layout=compact&hide_border=true&bg_color=0D1117&title_color=4ADE80&text_color=C9D1D9" alt="Top Languages"/>
+<h2>Consistency signal</h2>
 
-<br/>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=lshtiaq&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F256753190%3Fu%3D0da4caa7ef7457baf8704a1a5e8642d4af5631b7%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=lshtiaq&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F256753190%3Fu%3D0da4caa7ef7457baf8704a1a5e8642d4af5631b7%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="lshtiaq contribution activity" />
+</picture>
+</p>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=lshtiaq&theme=dark&hide_border=true&background=0D1117&ring=4ADE80&fire=4ADE80&currStreakLabel=4ADE80" alt="GitHub Streak"/>
+<hr />
 
-</div>
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/lshtiaq">GitHub</a></td>
+</tr>
+</table>
 
----
-
-## `> PROJECTS`
-
-<div align="center">
-
-<a href="https://github.com/lshtiaq/WebTech_Project_Fall2026-27_GroupNumbe-1-">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=lshtiaq&repo=WebTech_Project_Fall2026-27_GroupNumbe-1-&theme=chartreuse-dark&hide_border=true" alt="WebTech Project"/>
-</a>
-
-<a href="https://github.com/lshtiaq/Nasa-Space-App-challange-2026">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=lshtiaq&repo=Nasa-Space-App-challange-2026&theme=chartreuse-dark&hide_border=true" alt="NASA Space App Challenge"/>
-</a>
-
-<a href="https://github.com/lshtiaq/WebTech_Fall2026-27">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=lshtiaq&repo=WebTech_Fall2026-27&theme=chartreuse-dark&hide_border=true" alt="WebTech Course Repository"/>
-</a>
-
-</div>
-
----
-
-## `> ACTIVITY`
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=lshtiaq&bg_color=0d1117&color=4ade80&line=4ade80&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph"/>
-
-</div>
-
----
-
-## `> CONNECT`
-
-<div align="center">
-
-<a href="https://github.com/lshtiaq">
-  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=4ADE80" alt="GitHub"/>
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=lshtiaq&style=flat-square&color=4ade80&label=PROFILE+VIEWS" alt="Profile Views"/>
-
-<br/><br/>
-
-**`PIXEL MODE: ON`**
-
-<sub>Building. Learning. Committing.</sub>
-
-</div>
-
-<!-- END OF PROFILE README -->
+<p align="center"><sub>lshtiaq · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=lshtiaq">GitSkins</a></sub></p>
