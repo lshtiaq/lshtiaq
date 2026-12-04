@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=200&section=header&text=Ishtiaq%20Ahmed&fontColor=4ADE80&fontSize=48&desc=CSE%20Student%20%7C%20Developer&descColor=C9D1D9&descSize=18" alt="Ishtiaq Ahmed banner" width="100%" />
+  <img src="https://www.gitskins.com/api/section/hero?username=lshtiaq&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F256753190%3Fu%3D0da4caa7ef7457baf8704a1a5e8642d4af5631b7%26v%3D4" alt="lshtiaq hero visual" />
 </p>
 
 ## Stack
