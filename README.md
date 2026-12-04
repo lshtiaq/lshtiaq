@@ -1,117 +1,39 @@
-<!---->
-
-<h1 align="center">Hi 👋, I'm lshtiaq</h1>
+## Profile
 
 <p align="center">
-  <strong><em>✏️ A sentence about you and what you do.</em></strong>
+  <img src="https://www.gitskins.com/api/section/hero?username=lshtiaq&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F256753190%3Fu%3D0da4caa7ef7457baf8704a1a5e8642d4af5631b7%26v%3D4" alt="lshtiaq hero visual" />
 </p>
+
+**lshtiaq** · Frontend or full-stack engineer
+
+## About
+
+Building useful things and learning in public.
+
+- 👥 **0** followers · **0** following
+
+## Stack
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) `Dockerfile` ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+
+## Signals
+
+<table>
+<tr><td align="center"><b>4</b><br/><sub>repos</sub></td><td align="center"><b>0</b><br/><sub>stars</sub></td><td align="center"><b>61</b><br/><sub>contributions</sub></td></tr>
+</table>
+
+## Projects
 
 <p align="center">
-  <em>✏️ A sentence about you and what you do.</em>
-  <em>✏️ A sentence about you and what you do.</em>
+  <img src="https://www.gitskins.com/api/section/projects?username=lshtiaq&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F256753190%3Fu%3D0da4caa7ef7457baf8704a1a5e8642d4af5631b7%26v%3D4" alt="lshtiaq projects visual" />
 </p>
 
----
-
-## 🚀 About Me
-
-- <em>✏️ A sentence about you and what you do.</em>
-- <em>✏️ A sentence about you and what you do.</em>
-- <em>✏️ A sentence about you and what you do.</em>
-- <em>✏️ A sentence about you and what you do.</em>
-
----
-
-## 🧠 Featured Projects
-
-### 💳 RupeeWave — Banking Backend
-
-<em>✏️ Say this in your own words.</em>
-
-#### Highlights
-
-- <em>✏️ Say this in your own words.</em>
-- <em>✏️ Say this in your own words.</em>
-- <em>✏️ Say this in your own words.</em>
-- <em>✏️ Say this in your own words.</em>
-- PostgreSQL + Supabase migrations
-- <em>✏️ Say this in your own words.</em>
-
-🔗 **Live:** https://rupeewave.vercel.app
-
-📂 **Repository:** https://github.com/lshtiaq?tab=repositories
-
----
-
-### 🏍️ PillionPal — Ride-Sharing Backend
-
-<em>✏️ Say this in your own words.</em>
-
-#### Highlights
-
-- <em>✏️ Say this in your own words.</em>
-- <em>✏️ Say this in your own words.</em>
-- <em>✏️ Say this in your own words.</em>
-- PostgreSQL-powered backend
-- Structured API architecture
-
-🔗 **Live:** https://pillionpal-api.onrender.com
-
-📂 **Repository:** https://github.com/lshtiaq?tab=repositories
-
----
-
-## 🛠️ Tech Stack
-
-### Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,c" />
-</p>
-
-### Backend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express" />
-</p>
-
-### Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase" />
-</p>
-
-### Tools & Cloud
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,aws,vercel,vscode" />
-</p>
-
----
-
-## 📊 GitHub Statistics
+## Contact
 
 <p align="center">
-  <img height="170" src="https://www.gitskins.com/api/section/stats?username=lshtiaq&theme=github-dark&mode=dark" />
-  <img height="170" src="https://www.gitskins.com/api/section/stack?username=lshtiaq&theme=github-dark&mode=dark" />
+  <img src="https://www.gitskins.com/api/section/social?username=lshtiaq&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F256753190%3Fu%3D0da4caa7ef7457baf8704a1a5e8642d4af5631b7%26v%3D4" alt="lshtiaq social visual" />
 </p>
 
----
+<a href="https://github.com/lshtiaq">GitHub</a>
 
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/your-handle/">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:you@example.com">
-    <img src="https://skillicons.dev/icons?i=gmail" />
-  </a>
-</p>
-
-<p align="center">
-  <em>✏️ A sentence about you and what you do.</em>
-</p>
-
-<p align="center"><sub>lshtiaq · <a href="https://www.gitskins.com/readme-generator?template=community-sri-charan-machabhakthuni-eeip">Sri Charan Machabhakthuni</a> template by <a href="https://www.gitskins.com/creators/SreeCharan153">@SreeCharan153</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<p align="center"><sub>lshtiaq · <a href="https://www.gitskins.com/readme-generator?template=community-mani-developer-portfolio-pz5g">Mani Developer Portfolio</a> template by <a href="https://www.gitskins.com/creators/tylerderdan1">@tylerderdan1</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
