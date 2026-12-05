@@ -96,19 +96,18 @@ DEFS = f"""<defs><filter id="g" x="-30%" y="-30%" width="160%" height="160%"><fe
 LAYOUT = [
     ("JavaScript", "L", "M120,120 H290 L450,265", 215, 120),
     ("HTML", "L", "M120,190 H345 L450,265", 235, 190),
-    ("PHP", "L", "M120,380 H330 L450,265", 230, 380),
+    ("PHP", "L", "M120,345 H330 L450,265", 230, 345),
     ("TypeScript", "R", "M450,265 L570,150 H780", 680, 150),
     ("CSS", "R", "M450,265 L478,237 H780", 650, 237),
-    ("Python", "R", "M450,265 L570,380 H780", 680, 380),
+    ("Python", "R", "M450,265 L530,345 H780", 680, 345),
 ]
 
 
 def metro(per_repo, totals, avatar):
-    o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" role="img" aria-label="Metro map of @{USER}: each line is a language, each stop a repository">',
+    o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="900" height="368" viewBox="0 68 900 368" role="img" aria-label="Metro map of @{USER}: each line is a language, each stop a repository">',
          f"<title>@{USER} — language lines and repository stops</title><style>{CSS}</style>{DEFS}",
-         f'<rect width="900" height="470" rx="16" fill="{BG}"/><rect width="900" height="470" rx="16" fill="url(#grid)"/><rect x=".5" y=".5" width="899" height="469" rx="16" fill="none" stroke="#1f262b"/>',
-         f'<text x="36" y="42" font-family="{FONT}" font-size="12" letter-spacing="3" fill="#3fb950">DEV TRANSIT \u00b7 @{USER.upper()}</text>',
-         f'<text x="36" y="78" font-family="{SANS}" font-size="28" font-weight="700" fill="{TEXT}">Building the route, one repository at a time</text>']
+         f'<rect y="68" width="900" height="368" rx="16" fill="{BG}"/><rect y="68" width="900" height="368" rx="16" fill="url(#grid)"/><rect x=".5" y="68.5" width="899" height="367" rx="16" fill="none" stroke="#1f262b"/>',
+         '']
     active = [x for x in LAYOUT if x[0] in totals]
     # glow layer + crisp lines
     o.append('<g filter="url(#g)" opacity=".45">' + "".join(f'<path class="ln" pathLength="1" d="{d}" stroke="{COLORS[l]}" style="animation-delay:{i*.25:.2f}s"/>' for i, (l, s, d, *_r) in enumerate(active)) + "</g>")
@@ -124,11 +123,11 @@ def metro(per_repo, totals, avatar):
         o.append(f'<g filter="url(#g2)"><rect x="-11" y="-5" width="22" height="10" rx="5" fill="#f0f6fc" stroke="{COLORS[l]}" stroke-width="2.5" opacity="0">'
                  f'<set attributeName="opacity" to="1" begin="{2.4 + i*.9:.1f}s"/><animateMotion path="{d}" dur="{6.5 + i*.7:.1f}s" begin="{2.4 + i*.9:.1f}s" repeatCount="indefinite" rotate="auto"/></rect></g>')
     # terminal pills
-    for l, s, d, *_r in active:
+    for l, s, d, _sx, ly in active:
         c = COLORS[l]
         x = 34 if s == "L" else 766
-        o.append(f'<g class="fade" style="animation-delay:.2s"><rect x="{x}" y="{(120 if l=="JavaScript" else 190 if l=="HTML" else 380 if l=="PHP" else 150 if l=="TypeScript" else 237 if l=="CSS" else 380)-14}" width="100" height="28" rx="14" fill="{c}"/>'
-                 f'<text x="{x+50}" y="{(120 if l=="JavaScript" else 190 if l=="HTML" else 380 if l=="PHP" else 150 if l=="TypeScript" else 237 if l=="CSS" else 380)+4}" text-anchor="middle" font-family="{FONT}" font-size="11" font-weight="700" letter-spacing="1" fill="{ink(c)}">{l.upper()}</text></g>')
+        o.append(f'<g class="fade" style="animation-delay:.2s"><rect x="{x}" y="{ly-14}" width="100" height="28" rx="14" fill="{c}"/>'
+                 f'<text x="{x+50}" y="{ly+4}" text-anchor="middle" font-family="{FONT}" font-size="11" font-weight="700" letter-spacing="1" fill="{ink(c)}">{l.upper()}</text></g>')
     # interchange
     o.append(f'<g class="fade" style="animation-delay:1s"><circle class="pulse" cx="450" cy="265" r="36" stroke="#3fb950" stroke-width="2"/>'
              f'<circle cx="450" cy="265" r="36" fill="{BG}" stroke="#2ea043" stroke-width="2"/>'
@@ -136,23 +135,21 @@ def metro(per_repo, totals, avatar):
              f'<circle cx="450" cy="265" r="29" fill="none" stroke="#fff" stroke-width="4"/>'
              f'<rect x="402" y="305" width="96" height="26" rx="13" fill="{BG}" stroke="#30363d"/>'
              f'<text x="450" y="322.5" text-anchor="middle" font-family="{FONT}" font-size="13" font-weight="700" fill="#fff">@{USER}</text></g>')
-    o.append(f'<text x="36" y="446" font-family="{FONT}" font-size="10.5" fill="{MUTED}">lines = languages \u00b7 stops = repositories (largest contributor per language) \u00b7 data: GitHub API</text></svg>')
+    o.append(f'<text x="36" y="414" font-family="{FONT}" font-size="10.5" fill="{MUTED}">lines = languages \u00b7 stops = repositories (largest contributor per language) \u00b7 data: GitHub API</text></svg>')
     return "\n".join(o)
 
 
 def stats(totals, per_repo):
     rows = sorted(totals.items(), key=lambda kv: -kv[1])
     total = sum(totals.values())
-    h = 150 + len(rows) * 50 + 60
+    h = 90 + (len(rows) - 1) * 44 + 40
     X0, W = 190, 500
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="900" height="{h}" viewBox="0 0 900 {h}" role="img" aria-label="Language usage for @{USER}, by bytes across public repositories">',
          f"<title>@{USER} — language distribution</title><style>{CSS}</style>{DEFS}",
          f'<rect width="900" height="{h}" rx="16" fill="{BG}"/><rect width="900" height="{h}" rx="16" fill="url(#grid)"/><rect x=".5" y=".5" width="899" height="{h-1}" rx="16" fill="none" stroke="#1f262b"/>',
-         f'<text x="36" y="42" font-family="{FONT}" font-size="12" letter-spacing="3" fill="#3fb950">LANGUAGE LINES \u00b7 @{USER.upper()}</text>',
-         f'<text x="36" y="78" font-family="{SANS}" font-size="28" font-weight="700" fill="{TEXT}">Where the bytes actually go</text>',
-         f'<text x="36" y="102" font-family="{SANS}" font-size="13" fill="{MUTED}">Share of code by language across public repositories, highest to lowest</text>']
+         f'<text x="36" y="46" font-family="{SANS}" font-size="24" font-weight="700" fill="{TEXT}">Languages</text>']
     for i, (lang, b) in enumerate(rows):
-        y, pct, c = 150 + i * 50, b / total * 100, COLORS.get(lang, "#8b949e")
+        y, pct, c = 90 + i * 44, b / total * 100, COLORS.get(lang, "#8b949e")
         bw = max(0.1, W * pct / 100)
         t0 = 0.3 + i * 0.12
         dur = t0 + 1.6
@@ -167,9 +164,7 @@ def stats(totals, per_repo):
                  f'<circle cx="{X0+bw:.1f}" cy="{y}" r="9" fill="{BG}" stroke="{c}" stroke-width="4.5" filter="url(#g2)"><animate attributeName="cx" values="{X0};{X0};{X0+bw:.1f}" keyTimes="{kt}" keySplines="{spl}" calcMode="spline" dur="{dur:.2f}s" fill="freeze"/></circle>'
                  f'<text x="724" y="{y+5}" font-family="{FONT}" font-size="15" font-weight="700" fill="{c}">{pct:.2f}%</text>'
                  f'<text x="866" y="{y+4}" text-anchor="end" font-family="{FONT}" font-size="11" fill="{MUTED}">{mb(b)}</text></g>')
-    today = datetime.date.today().isoformat()
-    o.append(f'<text x="36" y="{h-38}" font-family="{FONT}" font-size="10.5" fill="{MUTED}">Method: GitHub Languages API (Linguist), bytes summed across {len(per_repo)} public non-fork repositories with code ({mb(total)} total).</text>'
-             f'<text x="36" y="{h-20}" font-family="{FONT}" font-size="10.5" fill="{MUTED}">Repository counts are not used. Large committed files weigh heavily; refreshed {today}.</text></svg>')
+    o.append("</svg>")
     return "\n".join(o)
 
 
