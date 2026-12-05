@@ -139,33 +139,53 @@ def metro(per_repo, totals, avatar):
     return "\n".join(o)
 
 
+SHOW_PCT = False   # True -> "JAVASCRIPT 73.8%" inside each pill
+MAX_PILLS = 5      # pills that fit on the line; the remaining languages are grouped into "Other"
+
+
 def stats(totals, per_repo):
+    """One compact row of language pills, ordered by real usage (bytes)."""
     rows = sorted(totals.items(), key=lambda kv: -kv[1])
     total = sum(totals.values())
-    h = 90 + (len(rows) - 1) * 44 + 40
-    X0, W = 190, 500
-    o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="900" height="{h}" viewBox="0 0 900 {h}" role="img" aria-label="Language usage for @{USER}, by bytes across public repositories">',
-         f"<title>@{USER} — language distribution</title><style>{CSS}</style>{DEFS}",
-         f'<rect width="900" height="{h}" rx="16" fill="{BG}"/><rect width="900" height="{h}" rx="16" fill="url(#grid)"/><rect x=".5" y=".5" width="899" height="{h-1}" rx="16" fill="none" stroke="#1f262b"/>',
-         f'<text x="36" y="46" font-family="{SANS}" font-size="24" font-weight="700" fill="{TEXT}">Languages</text>']
-    for i, (lang, b) in enumerate(rows):
-        y, pct, c = 90 + i * 44, b / total * 100, COLORS.get(lang, "#8b949e")
-        bw = max(0.1, W * pct / 100)
-        t0 = 0.3 + i * 0.12
-        dur = t0 + 1.6
-        kt = f"0;{t0/dur:.3f};1"
-        spl = "0 0 1 1;.4 0 .2 1"
-        o.append(f'<g>'
-                 f'<rect x="34" y="{y-14}" width="120" height="28" rx="14" fill="{c}"/>'
-                 f'<text x="94" y="{y+4}" text-anchor="middle" font-family="{FONT}" font-size="11" font-weight="700" letter-spacing="1" fill="{ink(c)}">{lang.upper()}</text>'
-                 f'<rect x="{X0}" y="{y-5}" width="{W+10}" height="10" rx="5" fill="#1a2025"/>'
-                 f'<g filter="url(#g)" opacity=".5"><rect x="{X0}" y="{y-5}" width="{bw:.1f}" height="10" rx="5" fill="{c}"><animate attributeName="width" values="0;0;{bw:.1f}" keyTimes="{kt}" keySplines="{spl}" calcMode="spline" dur="{dur:.2f}s" fill="freeze"/></rect></g>'
-                 f'<rect x="{X0}" y="{y-5}" width="{bw:.1f}" height="10" rx="5" fill="{c}"><animate attributeName="width" values="0;0;{bw:.1f}" keyTimes="{kt}" keySplines="{spl}" calcMode="spline" dur="{dur:.2f}s" fill="freeze"/></rect>'
-                 f'<circle cx="{X0+bw:.1f}" cy="{y}" r="9" fill="{BG}" stroke="{c}" stroke-width="4.5" filter="url(#g2)"><animate attributeName="cx" values="{X0};{X0};{X0+bw:.1f}" keyTimes="{kt}" keySplines="{spl}" calcMode="spline" dur="{dur:.2f}s" fill="freeze"/></circle>'
-                 f'<text x="724" y="{y+5}" font-family="{FONT}" font-size="15" font-weight="700" fill="{c}">{pct:.2f}%</text>'
-                 f'<text x="866" y="{y+4}" text-anchor="end" font-family="{FONT}" font-size="11" fill="{MUTED}">{mb(b)}</text></g>')
+    top, rest = rows[:MAX_PILLS], rows[MAX_PILLS:]
+    items = [(l, COLORS.get(l, "#8b949e"), b / total * 100) for l, b in top]
+    if len(rest) == 1:
+        items.append((rest[0][0], COLORS.get(rest[0][0], "#8b949e"), rest[0][1] / total * 100))
+    elif rest:
+        items.append(("Other", "#8b949e", sum(b for _, b in rest) / total * 100))
+    labels = [(l.upper() + (f" {p:.1f}%" if SHOW_PCT else "")) for l, _, p in items]
+    widths = [len(t) * 8 + 36 for t in labels]
+    gap, pad, H = 22, 30, 76
+    W = int(sum(widths) + gap * (len(items) - 1) + 2 * pad)
+    cy = H / 2
+    desc = ", ".join(f"{l} {p:.2f}%" for l, _, p in items)
+    o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Languages by usage: {desc}">',
+         f"<title>@{USER} \u2014 languages by usage</title><style>{CSS}</style>{DEFS}",
+         f'<rect width="{W}" height="{H}" rx="16" fill="{BG}"/><rect width="{W}" height="{H}" rx="16" fill="url(#grid)"/><rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="16" fill="none" stroke="#1f262b"/>',
+         f'<path d="M{pad},{cy} H{W-pad}" stroke="#1f262b" stroke-width="4" stroke-linecap="round"/>',
+         f'<g filter="url(#g2)"><rect x="-11" y="-5" width="22" height="10" rx="5" fill="#f0f6fc" stroke="#3fb950" stroke-width="2.5" opacity="0"><set attributeName="opacity" to="1" begin="1.6s"/>'
+         f'<animateMotion path="M{pad},{cy} H{W-pad}" dur="7s" begin="1.6s" repeatCount="indefinite" rotate="auto"/></rect></g>']
+    x = pad
+    for i, ((l, c, p), t, w) in enumerate(zip(items, labels, widths)):
+        d = f"{.2 + i * .15:.2f}s"
+        o.append(f'<g class="st" style="animation-delay:{d}"><rect x="{x}" y="{cy-15}" width="{w}" height="30" rx="15" fill="{c}" filter="url(#g)" opacity=".4"/>'
+                 f'<rect x="{x}" y="{cy-15}" width="{w}" height="30" rx="15" fill="{c}"/>'
+                 f'<text x="{x+w/2}" y="{cy+4}" text-anchor="middle" font-family="{FONT}" font-size="11" font-weight="700" letter-spacing="1" fill="{ink(c)}">{t}</text></g>')
+        x += w + gap
     o.append("</svg>")
     return "\n".join(o)
+
+
+def connect(kind):
+    """Animated 'button' used for the Connect section (README images cannot run CSS/JS in HTML, so these are SVGs)."""
+    label, c = {"linkedin": ("LINKEDIN", "#0a66c2"), "email": ("EMAIL", "#ea4335")}[kind]
+    icon = (f'<text x="32" y="34.5" text-anchor="middle" font-family="{SANS}" font-size="15" font-weight="800" fill="{c}">in</text>' if kind == "linkedin" else
+            f'<rect x="24.5" y="23.5" width="15" height="11" rx="2" fill="none" stroke="{c}" stroke-width="1.8"/><path d="M25,24.5 L32,30.5 L39,24.5" fill="none" stroke="{c}" stroke-width="1.8" stroke-linejoin="round"/>')
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="190" height="58" viewBox="0 0 190 58" role="img" aria-label="{label.title()}">'
+            f'<title>{label.title()}</title><style>{CSS}</style>{DEFS}'
+            f'<g class="st"><rect x="10" y="10" width="170" height="38" rx="19" fill="{c}" filter="url(#g)" opacity=".4"/><rect x="10" y="10" width="170" height="38" rx="19" fill="{c}"/>'
+            f'<circle class="pulse" cx="32" cy="29" r="13" stroke="#fff" stroke-width="2"/><circle cx="32" cy="29" r="13" fill="#fff"/>{icon}'
+            f'<text x="58" y="33.5" font-family="{FONT}" font-size="12" font-weight="700" letter-spacing="1.5" fill="#fff">{label}</text></g></svg>')
 
 
 if __name__ == "__main__":
@@ -175,4 +195,6 @@ if __name__ == "__main__":
         print(f"{k:12s} {v:>10,d} bytes  {v/total*100:6.2f}%")
     open(os.path.join(ASSETS, "metro-map.svg"), "w", encoding="utf-8").write(metro(per_repo, totals, avatar_data_uri()))
     open(os.path.join(ASSETS, "language-stats.svg"), "w", encoding="utf-8").write(stats(totals, per_repo))
-    print("wrote assets/metro-map.svg and assets/language-stats.svg")
+    for k in ("linkedin", "email"):
+        open(os.path.join(ASSETS, f"connect-{k}.svg"), "w", encoding="utf-8").write(connect(k))
+    print("wrote metro-map, language-stats and connect-*.svg")
