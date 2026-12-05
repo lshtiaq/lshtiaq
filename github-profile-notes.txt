@@ -1,0 +1,103 @@
+=====================================================
+  GITHUB PROFILE (lshtiaq) - MONE RAKHAR BISHOY
+=====================================================
+
+1. FILE STRUCTURE (repo: github.com/lshtiaq/lshtiaq)
+-----------------------------------------------------
+  README.md                         -> profile er main page
+  assets/metro-map.svg              -> animated metro map
+  assets/language-stats.svg         -> language percentage bars
+  assets/avatar.png                 -> fallback avatar
+  scripts/build.py                  -> SVG gulo banay
+  scripts/languages-snapshot.json   -> API fail korle backup data
+  .github/workflows/update-profile.yml -> auto-update workflow
+
+
+2. AUTO UPDATE KIVABE KAJ KORE
+-----------------------------------------------------
+  - Prottek Sombar GitHub nijei workflow chalay (cron: "0 3 * * 1").
+  - Workflow build.py chalay, SVG update kore, nijei commit kore.
+  - Apnake bar bar "Run workflow" chapte hobe na.
+  - "Run workflow" button shudhu test ba tatkhonik update er jonno.
+  - Kokhono kokhono GitHub kichu ghonta deri kore chalate pare. Normal.
+
+
+3. PC THEKE KICHU PUSH KORAR AGE
+-----------------------------------------------------
+  Action nijei commit kore, tai age pull kore nin:
+
+      cd D:\Documents\Gitskin\lshtiaq
+      git pull
+      (apnar kaj korun)
+      git add .
+      git commit -m "message"
+      git push
+
+
+4. HATE UPDATE KORTE CHAILE
+-----------------------------------------------------
+  Option A (GitHub e):
+      Repo -> Actions tab -> Update profile SVGs -> Run workflow
+
+  Option B (PC te):
+      python scripts/build.py
+      git add .
+      git commit -m "Update stats"
+      git push
+
+
+5. UPDATE FREQUENCY BODLANO
+-----------------------------------------------------
+  update-profile.yml er cron line bodlan:
+      Prottek Sombar    : "0 3 * * 1"
+      Prottek din       : "0 3 * * *"
+      Mashe ekbar       : "0 3 1 * *"
+
+
+6. SOMOSSA HOLE KI KORBEN
+-----------------------------------------------------
+  * Actions e lal cross / push fail:
+      Settings -> Actions -> General -> Workflow permissions
+      -> "Read and write permissions" select kore Save.
+
+  * Workflow ar cholche na (60 din kono activity na thakle):
+      Actions tab -> workflow select -> "Enable workflow".
+
+  * SVG update hoyeche kintu profile e purono dekhay:
+      Ctrl+Shift+R diye hard refresh.
+
+  * Git er "LF will be replaced by CRLF" warning:
+      Windows er normal warning, ignore korun.
+
+  * build.py te "403 / rate limit" error:
+      Nijei snapshot theke kaj kore. Chaile GITHUB_TOKEN set korun.
+
+
+7. STATS SAMPORKE JANAR JINIS
+-----------------------------------------------------
+  - Stats ashe GitHub Languages API (Linguist) theke, bytes hishebe,
+    public non-fork repo gulor joma.
+  - Repo count diye percentage hishab kora hoyni.
+  - Private repo ba fork stats e ashe na.
+  - JavaScript er boro percentage (~73%) mainly Nasa-Space-App repo er
+    boro committed file er karone. Linguist committed file bad dey na.
+  - Notun repo/language add holei map ar bars e ashbe (next update e).
+    Map er layout 6 ta language er jonno design kora, notun language
+    ashle layout edit korte hote pare. Amake bolben.
+
+
+8. AVATAR
+-----------------------------------------------------
+  - Shuru te low quality avatar chhilo (screenshot theke crop).
+  - Workflow cholle GitHub theke real avatar fetch hoye SVG e boshe jay.
+  - Profile picture bodlale next update e SVG te bodlabe.
+
+
+9. RONG / TAGLINE / DESIGN BODLANO
+-----------------------------------------------------
+  - Rong, tagline, layout scripts/build.py te ache.
+  - Bodlate chaile Claude ke bolun, ba build.py edit kore push korun.
+  - Tagline: "Building the route, one repository at a time"
+
+
+=====================================================
