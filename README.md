@@ -1,6 +1,10 @@
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=lshtiaq&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F256753190%3Fu%3D0da4caa7ef7457baf8704a1a5e8642d4af5631b7%26v%3D4" alt="lshtiaq hero visual" />
-</p>
+<picture>
+<source media="(prefers-color-scheme: light)"
+srcset="https://www.gitskins.com/api/section/metro-map?
+username=lshtiaq&mode=light&v=2026-11-11" />
+<img src="https://www.gitskins.com/api/section/metro-map?
+username=lshtiaq&mode=dark&v=2026-11-11" width="100%" alt="lshtiaq's repositories as a metro map, one line per language" />
+</picture>
 
 ## Stack
 
