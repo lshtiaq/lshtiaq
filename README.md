@@ -6,20 +6,14 @@
 
 </div>
 
-## About
+## Connect with Me
 
-**Ishtiaq Ahmed** · CSE student at [AIUB](https://www.aiub.edu), Dhaka, Bangladesh · looking for software / web developer internships and part-time roles.
-
-## Repositories
-
-| Project | What it is |
-| --- | --- |
-| [Nasa-Space-App-challange-2026](https://github.com/lshtiaq/Nasa-Space-App-challange-2026) | NASA Space Apps Challenge 2026: interactive 3D Mars exploration and survival-planning web app (team project; I built the Survival Simulator segment) |
-| [WebTech_Project_Fall2026-27_GroupNumbe-1-](https://github.com/lshtiaq/WebTech_Project_Fall2026-27_GroupNumbe-1-) | Web Technologies course group project |
-| [WebTech_Fall2026-27](https://github.com/lshtiaq/WebTech_Fall2026-27) | Web Technologies coursework |
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/ishtiaq-ahmed-26572930b) · [Email](mailto:ishtiaqother@gmail.com)
-
-<sub>Maps and stats are generated from GitHub data by [`scripts/build.py`](scripts/build.py).</sub>
+<p align="center">
+  <a href="https://www.linkedin.com/in/ishtiaq-ahmed-26572930b" target="_blank">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" />
+  </a>
+  &nbsp;
+  <a href="mailto:ishtiaqother@gmail.com">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" />
+  </a>
+</p>
