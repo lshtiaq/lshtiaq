@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/metro-map.svg?v=3" alt="Metro map of @lshtiaq: each line is a programming language, each stop a repository" width="100%"/>
-
 <img src="assets/language-stats.svg?v=3" alt="Programming languages by usage" />
 
 </div>
