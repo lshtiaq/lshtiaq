@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-07",
+ "fetched": "2026-12-14",
  "repos": {
   "Nasa-Space-App-challange-2026": {
    "JavaScript": 6667704,
@@ -10,10 +10,10 @@
    "Dockerfile": 579
   },
   "WebTech_Fall2026-27": {
-   "PHP": 13735,
-   "HTML": 12026,
-   "CSS": 4555,
-   "JavaScript": 2059
+   "PHP": 54024,
+   "HTML": 39648,
+   "CSS": 23382,
+   "JavaScript": 8193
   },
   "WebTech_Project_Fall2026-27_GroupNumbe-1-": {
    "HTML": 364622,
