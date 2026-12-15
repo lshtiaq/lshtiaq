@@ -28,7 +28,7 @@
   </picture>
 </p>
 <!-- SNAPSHOT:START -->
-<p align="center"><sub><samp>snapshot 2026-12-15 · ★ 0 · commits 86 (last year) · PRs 4 · issues 0 · rank C</samp></sub></p>
+<p align="center"><sub><samp>snapshot 2026-12-15 · ★ 0 · commits 87 (last year) · PRs 4 · issues 0 · rank C</samp></sub></p>
 <!-- SNAPSHOT:END -->
 
 ### 🟥 <samp>activity</samp>
@@ -47,7 +47,7 @@
   </picture>
 </p>
 <!-- ACTIVITY:START -->
-<p align="center"><sub>📅 95 contributions · 21 active days in the last year (snapshot 2026-12-15) · <a href="https://github.com/users/lshtiaq/contributions">open live calendar ↗</a></sub></p>
+<p align="center"><sub>📅 96 contributions · 21 active days in the last year (snapshot 2026-12-15) · <a href="https://github.com/users/lshtiaq/contributions">open live calendar ↗</a></sub></p>
 <!-- ACTIVITY:END -->
 
 ### 🟥 <samp>connect</samp>
