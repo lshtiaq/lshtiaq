@@ -18,7 +18,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=lshtiaq&show_icons=true&hide=contribs&title_color=e11d2e&icon_color=e11d2e&text_color=f5f5f5&bg_color=0b0b0f&border_color=3a1218&rank_icon=github&v=20261215">
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=lshtiaq&show_icons=true&hide=contribs&title_color=c4122a&icon_color=c4122a&text_color=18181b&bg_color=ffffff&border_color=e4c7cb&rank_icon=github&v=20261215">
-    <img src="https://github-readme-stats.vercel.app/api?username=lshtiaq&show_icons=true&hide=contribs&title_color=c4122a&icon_color=c4122a&text_color=18181b&bg_color=ffffff&border_color=e4c7cb&rank_icon=github&v=20261215" width="467" alt="GitHub stats — stars, commits, pull requests, issues and rank (live card)">
+    <img src="https://github-readme-stats.vercel.app/api?username=lshtiaq&show_icons=true&hide=contribs&title_color=c4122a&icon_color=c4122a&text_color=18181b&bg_color=ffffff&border_color=e4c7cb&rank_icon=github&v=20261215" width="467" alt="lshtiaq's GitHub stats — stars, commits, pull requests, issues and rank (live card)">
   </picture>
   &nbsp;
   <picture>
