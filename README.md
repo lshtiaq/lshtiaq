@@ -31,7 +31,7 @@
 <p align="center"><sub><samp>snapshot 2026-12-19 · ★ 0 · commits 100 (last year) · PRs 4 · issues 0 · rank C</samp></sub></p>
 <!-- SNAPSHOT:END -->
 
-### 🟥 <samp>activity</samp>
+<!-- ### 🟥 <samp>activity</samp>
 
 <p align="center">
   <a href="https://github.com/users/lshtiaq/contributions"><picture>
@@ -46,9 +46,9 @@
     <img src="https://streak-stats.demolab.com?user=lshtiaq&background=ffffff&border=e4c7cb&stroke=e4c7cb&ring=c4122a&fire=c4122a&currStreakNum=18181b&sideNums=18181b&currStreakLabel=c4122a&sideLabels=c4122a&dates=6b7280&v=20261219" width="360" alt="Contribution streak for lshtiaq — current and longest streak (live card)">
   </picture>
 </p>
-<!-- ACTIVITY:START -->
-<p align="center"><sub>📅 109 contributions · 22 active days in the last year (snapshot 2026-12-19) · <a href="https://github.com/users/lshtiaq/contributions">open live calendar ↗</a></sub></p>
-<!-- ACTIVITY:END -->
+
+<p align="center"><sub>📅 109 contributions · 22 active days in the last year (snapshot 2026-12-19) · <a href="https://github.com/users/lshtiaq/contributions">open live calendar ↗</a></sub></p> -->
+
 
 ### 🟥 <samp>connect</samp>
 
