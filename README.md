@@ -55,5 +55,5 @@
 <p align="center">
   <a href="https://github.com/lshtiaq"><img src="https://img.shields.io/badge/GitHub-lshtiaq-0b0b0f?style=for-the-badge&logo=github&logoColor=white&labelColor=e11d2e" alt="GitHub: lshtiaq" height="28"></a>
   <a href="https://www.linkedin.com/in/ishtiaq-ahmed-26572930b"><img src="https://img.shields.io/badge/LinkedIn-Ishtiaq%20Ahmed-0b0b0f?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=e11d2e" alt="LinkedIn: Ishtiaq Ahmed" height="28"></a>
-  <a href="mailto:ishtiaqother@gmail.com"><img src="https://img.shields.io/badge/Email-ishtiaqother%40gmail.com-0b0b0f?style=for-the-badge&logo=gmail&logoColor=white&labelColor=e11d2e" alt="Email: ishtiaqother@gmail.com" height="28"></a>
+  <!-- <a href="mailto:ishtiaqother@gmail.com"><img src="https://img.shields.io/badge/Email-ishtiaqother%40gmail.com-0b0b0f?style=for-the-badge&logo=gmail&logoColor=white&labelColor=e11d2e" alt="Email: ishtiaqother@gmail.com" height="28"></a> -->
 </p>
