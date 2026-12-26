@@ -11,7 +11,7 @@
   Keep the SNAPSHOT/ACTIVITY comment markers and the `v=` parameter on card URLs intact.
   Alt text is intentionally generic so it never goes stale.
 -->
-
+<!--
 ### 🟥 <samp>stats</samp>
 
 <p align="center">
@@ -27,9 +27,9 @@
     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lshtiaq&layout=compact&langs_count=6&title_color=c4122a&text_color=18181b&bg_color=ffffff&border_color=e4c7cb&v=20261226" width="300" alt="Most used languages across lshtiaq's public repositories (live card)">
   </picture>
 </p>
-<!-- SNAPSHOT:START -->
+
 <p align="center"><sub><samp>snapshot 2026-12-25 · ★ 0 · commits 178 (last year) · PRs 4 · issues 0 · rank C</samp></sub></p>
-<!-- SNAPSHOT:END -->
+
 
 <!-- ### 🟥 <samp>activity</samp>
 
