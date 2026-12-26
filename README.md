@@ -49,10 +49,9 @@
 
 <p align="center"><sub>📅 109 contributions · 22 active days in the last year (snapshot 2026-12-19) · <a href="https://github.com/users/lshtiaq/contributions">open live calendar ↗</a></sub></p> -->
 
-
-### 🟥 <samp>connect</samp>
+<!-- ### 🟥 <samp>connect</samp>
 
 <p align="center">
   <a href="https://github.com/lshtiaq"><img src="https://img.shields.io/badge/GitHub-lshtiaq-0b0b0f?style=for-the-badge&logo=github&logoColor=white&labelColor=e11d2e" alt="GitHub: lshtiaq" height="28"></a>
   <a href="https://www.linkedin.com/in/ishtiaq-ahmed-26572930b"><img src="https://img.shields.io/badge/LinkedIn-Ishtiaq%20Ahmed-0b0b0f?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=e11d2e" alt="LinkedIn: Ishtiaq Ahmed" height="28"></a>
-</p>
+</p> -->
